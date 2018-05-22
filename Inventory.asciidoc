@@ -1,0 +1,50 @@
+:toc: macro
+:toc-title:
+
+toc::[]
+
+== Introduction
+
+The inventory will be an object with all the information of the private or cloud infrastructure. In this object we need to specify cores, memory and storage allocated in each machine to be able to calculate the rating.
+
+
+=== AWS (Amazon Web Service)
+
+In AWS we can get the inventory information with link:https://docs.aws.amazon.com/cli/latest/reference/ssm/get-inventory.html[get-inventory]
+
+Command:
+[source,shell]
+----
+aws ssm get-inventory
+----
+output:
+[source,json]
+----
+{
+  "Entities": [
+      {
+          "Data": {
+              "AWS:InstanceInformation": {
+                  "Content": [
+                      {
+                          "ComputerName": "ip-172-31-44-222.us-west-2.compute.internal",
+                          "InstanceId": "i-0cb2b964d3e14fd9f",
+                          "IpAddress": "172.31.44.222",
+                          "AgentType": "amazon-ssm-agent",
+                          "ResourceType": "EC2Instance",
+                          "AgentVersion": "2.0.672.0",
+                          "PlatformVersion": "2016.09",
+                          "PlatformName": "Amazon Linux AMI",
+                          "PlatformType": "Linux"
+                      }
+                  ],
+                  "TypeName": "AWS:InstanceInformation",
+                  "SchemaVersion": "1.0",
+                  "CaptureTime": "2017-02-20T18:03:58Z"
+              }
+          },
+          "Id": "i-0cb2b964d3e14fd9f"
+      }
+  ]
+}
+----
