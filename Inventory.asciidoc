@@ -31,7 +31,7 @@ Example
 {
    "dkoku.hostname" : {
        "cpu": 8,
-       "memory": 8192
+       "memory": 8192,
        "storage": 100
    }
 }
