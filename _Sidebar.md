@@ -1,5 +1,5 @@
 1.[Process](https://github.com/project-koku/kokudaka/wiki/Process)
 + [Metrics](https://github.com/project-koku/kokudaka/wiki/Metrics)
 + [Inventory](https://github.com/project-koku/kokudaka/wiki/Inventory)
-+ [Price Plan](https://github.com/project-koku/kokudaka/wiki/PricePlan)
++ [Price Plan](https://github.com/project-koku/kokudaka/wiki/Price-Plan)
 + [Rating](https://github.com/project-koku/kokudaka/wiki/Rating)
