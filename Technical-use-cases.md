@@ -1,0 +1,1 @@
+Technical use cases for Kokudaka, describing the technical use cases that will covered by the API
