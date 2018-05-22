@@ -8,7 +8,7 @@ toc::[]
 
 The process consists of collecting all the necessary information to be able to make the rating: we'll need the *inventory* (All cost components of the provider like containers, virtual machines, balancers... with their allocated resources) and *metrics* (All usable units related with the resource like cores, memory, storage between the dates that we wanna calculate the rating).
 
-The PricePlan define all applicable rates for a _resource_ or a set of _resources_
+The PricePlan define all applicable rates for a user
 
 image::https://user-images.githubusercontent.com/3019213/40352562-6e05d6dc-5daf-11e8-8771-7240fde9886b.png[Process] 
 
