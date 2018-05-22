@@ -5,7 +5,7 @@ toc::[]
 
 == Introduction
 
-The inventory will be an object with all the information of the private or cloud infrastructure. In this object we need to specify cores, memory and storage allocated in each machine to be able to calculate the rating.
+The inventory will be an object with all the information of the private or cloud infrastructure. In this object we need to specify cores, memory and storage allocated in each machine, container, network ... (any cost unit) to be able to calculate the rating.
 
 == Input format
 
