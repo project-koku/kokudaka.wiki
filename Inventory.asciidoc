@@ -5,18 +5,34 @@ toc::[]
 
 == Introduction
 
-The inventory will be an object with all the information of the private or cloud infrastructure. In this object we need to specify cores, memory and storage allocated in each machine, container, network ... (any cost unit) to be able to calculate the rating.
+The inventory will be an object with all the information of the private or cloud infrastructure. In this object we need to specify cores, memory and storage allocated in each machine, container, network ... (any cost unit) to be able to calculate the rating. 
 
+One of the costs that you will see in the cost reports of the actual cloud providers is the allocated resources. 
 
 .Sample Costs Report
 [width="80%",cols="3,^2,^2,^2,^2,10",options="header"]
 |=========================================================
-|Basic Gears |CPU |Memory|Storage|Region|Notes
+|Gears |CPU |Memory|Storage|Region|Notes
 
 |Small |1x | 512MB | 1GB** | US only |
 $0.02/hour*
 
+|Small.highcpu |2x | 512MB | 1GB** | US & Europe |
+$0.025 / hour
+
+|Medium |2x | 1GB | 1GB** | US & Europe |
+$0.05 / hour
+
+|Large |4x | 2GB | 1GB** | US & Europe |
+$0.10 / hour
 |=========================================================
+
+So we need to know the resources of each of them to calculate the rating based in the quantity, cloud providers like AWS, GCP or Azure have a pricing model based in the allocated and used resources.
+
+-  link:https://aws.amazon.com/pricing/services/[AWS Pricing]
+-  link:https://cloud.google.com/pricing/[GCP Pricing]
+-  link:https://azure.microsoft.com/en-us/pricing/[Azure Pricing]
+
 == Input format
 
 The format of this json should be like the following scheme
