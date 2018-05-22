@@ -7,6 +7,35 @@ toc::[]
 
 The inventory will be an object with all the information of the private or cloud infrastructure. In this object we need to specify cores, memory and storage allocated in each machine to be able to calculate the rating.
 
+== Input format
+
+The format of this json should be like the following scheme
+
+[source,json]
+----
+{
+   "<machine_name>" : {
+       "cpu": "<quantity>", //cores
+       "memory": "<quantity>" //MB
+       "storage": "<quantity>" //GB
+       "<additional allocated metric>": "<quantity>" //Standard  
+   }
+  ...
+}
+----
+
+Example
+
+[source,json]
+----
+{
+   "dkoku.hostname" : {
+       "cpu": 8,
+       "memory": 8192
+       "storage": 100
+   }
+}
+----
 
 === AWS (Amazon Web Service)
 
