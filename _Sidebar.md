@@ -15,3 +15,11 @@
 + [Price Plan](https://github.com/project-koku/kokudaka/wiki/Price-Plan)
 + [Rating](https://github.com/project-koku/kokudaka/wiki/Rating)
 
+3. [Models](https://github.com/project-koku/kokudaka/wiki/Models)
++ [Price Plan](https://github.com/project-koku/kokudaka/wiki/Price-Plan)
++ [Rate](https://github.com/project-koku/kokudaka/wiki/Rate)
++ [Tier](https://github.com/project-koku/kokudaka/wiki/Tier)
++ [Discount- Rate Modifier](https://github.com/project-koku/kokudaka/wiki/Rate-Modifier)
++ [Usage](https://github.com/project-koku/kokudaka/wiki/Usage)
++ [Context](https://github.com/project-koku/kokudaka/wiki/Process)
++ [Usage metrics](https://github.com/project-koku/kokudaka/wiki/Usage-Metrics)
