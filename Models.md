@@ -7,4 +7,4 @@
 + [Discount- Rate Modifier](https://github.com/project-koku/kokudaka/wiki/Rate-Modifier)
 + [Usage](https://github.com/project-koku/kokudaka/wiki/Usage)
 + [Context](https://github.com/project-koku/kokudaka/wiki/Process)
-+ [Usage metrics](https://github.com/project-koku/kokudaka/wiki/Usage-Metrics)
++ [Measurement type](https://github.com/project-koku/kokudaka/wiki/Usage-Type)
