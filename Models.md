@@ -1,6 +1,5 @@
 (Beautiful picture that gets everything that is below together)
 
-[Models](https://github.com/project-koku/kokudaka/wiki/Models)
 + [Price Plan](https://github.com/project-koku/kokudaka/wiki/Price-Plan)
 + [Rate](https://github.com/project-koku/kokudaka/wiki/Rate)
 + [Tier](https://github.com/project-koku/kokudaka/wiki/Tier)
