@@ -6,6 +6,7 @@ A rate consists on an input value (value) and a fixed and variable rate, that is
 
 Fixed rate is applied in full, independently of the input, while variable rates are applied depending on the input value. When applying fixed rate, that can be prorated by time or not, depending on the calculation (see below)
 
+The variable rate is applied depending on the unit of the value (i.e. # of CPU, Mhz, MB, etc). See
 -----
 
 ## Calculation:
